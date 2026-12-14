@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ebos_navy">#0F3D5E</color>
+    <color name="ebos_blue">#2F80ED</color>
+    <color name="ebos_green">#1E8E5A</color>
+    <color name="ebos_amber">#B7791F</color>
+    <color name="ebos_red">#C0392B</color>
+    <color name="ebos_surface">#F6F8FA</color>
+    <color name="ebos_on_surface">#14202B</color>
+</resources>

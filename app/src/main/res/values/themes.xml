@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Ebos" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ebos_navy</item>
+        <item name="colorSecondary">@color/ebos_blue</item>
+        <item name="android:colorBackground">@color/ebos_surface</item>
+        <item name="colorSurface">@color/ebos_surface</item>
+        <item name="colorOnSurface">@color/ebos_on_surface</item>
+    </style>
+</resources>
